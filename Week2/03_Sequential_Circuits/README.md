@@ -104,13 +104,10 @@ flowchart LR
 
 ### 5.5 Code, Circuit Diagram and Simulation Evidence
 
-**Combined TL-Verilog code and circuit diagram screenshot**
-
-[Insert the single screenshot containing the Fibonacci TL-Verilog code and its corresponding circuit / design diagram here.]
-
 **Makerchip waveform screenshot**
 
-[Insert the actual Fibonacci simulation waveform screenshot here.]
+<img width="1080" height="1165" alt="WhatsApp Image 2026-12-31 at 8 06 16 PM" src="https://github.com/user-attachments/assets/e6d954b5-4614-4d3a-9b5d-2034eddc25f5" />
+
 
 **Observed sequence**
 
@@ -162,13 +159,10 @@ flowchart LR
 
 ### 6.6 Code, Circuit Diagram and Simulation Evidence
 
-**Combined TL-Verilog code and circuit diagram screenshot**
+**Combined TL-Verilog code and circuit diagram and waveform screenshot**
 
-[Insert the single screenshot containing the validity experiment TL-Verilog code and its corresponding circuit / design diagram here.]
+![Uploading image.png…]()
 
-**Makerchip waveform screenshot**
-
-[Insert the actual validity experiment waveform screenshot here.]
 
 **Result analysis**
 
