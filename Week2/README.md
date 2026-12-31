@@ -80,9 +80,20 @@ The AND gate produces logic 1 only when both inputs are logic 1.
 
 **Working:** The output is HIGH only when A and B are both HIGH.
 
-**Simulation result – AND gate**
+## Circuit illustration – AND gate
 
-> **[Insert your AND-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[AND]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – AND gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual AND-gate result screenshot.** |
 
 **Observation:** The simulated output should match the AND truth table for all input combinations.
 
@@ -101,9 +112,20 @@ The OR gate produces logic 1 when at least one input is logic 1.
 
 **Working:** The output is LOW only when both inputs are LOW.
 
-**Simulation result – OR gate**
+## Circuit illustration – OR gate
 
-> **[Insert your OR-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[OR]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – OR gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual OR-gate result screenshot.** |
 
 **Observation:** The simulated output should become HIGH when either input or both inputs are HIGH.
 
@@ -120,9 +142,19 @@ The NOT gate, also called an inverter, has one input and produces its complement
 
 **Working:** A LOW input produces a HIGH output, and a HIGH input produces a LOW output.
 
-**Simulation result – NOT gate**
+## Circuit illustration – NOT gate
 
-> **[Insert your NOT-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[NOT / Inverter]
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – NOT gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual NOT-gate result screenshot.** |
 
 **Observation:** The output should always be the logical complement of the input.
 
@@ -139,9 +171,20 @@ The NAND gate is the complement of the AND gate. Its output is LOW only when bot
 | 1 | 0 | 1 |
 | 1 | 1 | 0 |
 
-**Simulation result – NAND gate**
+## Circuit illustration – NAND gate
 
-> **[Insert your NAND-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[NAND]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – NAND gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual NAND-gate result screenshot.** |
 
 **Observation:** The output should be LOW only for the input combination A = 1 and B = 1. NAND is a universal gate.
 
@@ -158,9 +201,20 @@ The NOR gate is the complement of the OR gate. Its output is HIGH only when both
 | 1 | 0 | 0 |
 | 1 | 1 | 0 |
 
-**Simulation result – NOR gate**
+## Circuit illustration – NOR gate
 
-> **[Insert your NOR-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[NOR]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – NOR gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual NOR-gate result screenshot.** |
 
 **Observation:** The output should be HIGH only when both inputs are LOW. NOR is also a universal gate.
 
@@ -177,9 +231,20 @@ The XOR (Exclusive-OR) gate produces logic 1 when its two inputs are different.
 | 1 | 0 | 1 |
 | 1 | 1 | 0 |
 
-**Simulation result – XOR gate**
+## Circuit illustration – XOR gate
 
-> **[Insert your XOR-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[XOR]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – XOR gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual XOR-gate result screenshot.** |
 
 **Observation:** The output should be HIGH when exactly one input is HIGH.
 
@@ -196,9 +261,20 @@ The XNOR (Exclusive-NOR) gate produces logic 1 when its two inputs are equal.
 | 1 | 0 | 0 |
 | 1 | 1 | 1 |
 
-**Simulation result – XNOR gate**
+## Circuit illustration – XNOR gate
 
-> **[Insert your XNOR-gate Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((A)) --> G[XNOR]
+ B((B)) --> G
+ G --> Y((Y))
+```
+
+**Your Makerchip simulation screenshot – XNOR gate**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual XNOR-gate result screenshot.** |
 
 **Observation:** The output should be HIGH when both inputs have the same value.
 
@@ -250,9 +326,21 @@ Y=\overline{S}A+SB
 
 **Working:** When S = 0, input A is selected. When S = 1, input B is selected. A multiplexer is useful when a circuit must choose one data source from several available sources.
 
-**Simulation result – MUX**
+## Circuit illustration – 2-to-1 MUX
 
-> **[Insert your MUX Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A((Input A)) --> M[MUX]
+ B((Input B)) --> M
+ S((Select S)) --> M
+ M --> Y((Output Y))
+```
+
+**Your Makerchip simulation screenshot – MUX**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual MUX result screenshot.** |
 
 **Observation:** The output should follow the input selected by the select signal. Verify the output for each select condition shown in the experiment.
 
@@ -270,9 +358,21 @@ A combinational calculator is a digital circuit that performs a selected arithme
 
 **Design considerations:** The supported operations, operand width, output width and handling of overflow depend on the actual implementation. Document these details according to the Makerchip design used in the workshop.
 
-**Simulation result – Combinational calculator**
+## Functional block diagram – Combinational calculator
 
-> **[Insert your combinational-calculator Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A[Operand A] --> ALU[Combinational operation logic]
+ B[Operand B] --> ALU
+ OP[Operation select] --> ALU
+ ALU --> R[Result]
+```
+
+**Your Makerchip simulation screenshot – Combinational calculator**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual combinational-calculator result screenshot.** |
 
 **Observation:** The output should correspond to the current operands and selected operation. Compare the displayed result with the expected result for the input combination used in the simulation.
 
@@ -298,9 +398,20 @@ In a basic binary multiplication process, each bit of one operand contributes a 
 - **Hardware structure:** Partial-product generation and addition logic determine the implementation.
 - **Verification:** Test cases should include representative input values and compare the output with the expected product.
 
-**Simulation result – FPGA multiplier**
+## Functional block diagram – Multiplier
 
-> **[Insert your FPGA-multiplier Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A[Operand A] --> M[Multiplication logic]
+ B[Operand B] --> M
+ M --> P[Product]
+```
+
+**Your Makerchip simulation screenshot – FPGA multiplier**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual multiplier result screenshot.** |
 
 **Observation:** The multiplier output should represent the product of the two input operands according to the signedness and bit widths used in the design. Confirm that the output width is sufficient for the implemented multiplication.
 
@@ -330,9 +441,24 @@ A digital design based on the Pythagorean theorem can use arithmetic operations 
 
 **Implementation note:** The actual design may use integer or fixed-width arithmetic. The supported input range, precision and output format depend on the implementation.
 
-**Simulation result – Pythagorean theorem design**
+## Functional block diagram – Pythagorean theorem
 
-> **[Insert your Pythagorean-theorem Makerchip screenshot here]**
+```mermaid
+flowchart TD
+ A[Side a] --> S1[Square a]
+ B[Side b] --> S2[Square b]
+ S1 --> ADD[Add squared values]
+ S2 --> ADD
+ ADD --> CHECK[Compare with c squared / implemented output]
+ C[Hypotenuse c] --> CHECK
+ CHECK --> R[Result]
+```
+
+**Your Makerchip simulation screenshot – Pythagorean theorem**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual Pythagorean-theorem result screenshot.** |
 
 **Observation:** The output should demonstrate the arithmetic relationship implemented by the design. Verify it using the input values and output format supported by the experiment.
 
@@ -379,9 +505,21 @@ A sequential calculator performs arithmetic operations while using clocked state
 - **Control:** Determines the operation or state transition.
 - **Output:** Presents the result according to the design's operation and timing.
 
-**Simulation result – Sequential calculator**
+## Functional block diagram – Sequential calculator
 
-> **[Insert your sequential-calculator Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ I[Inputs and operation] --> L[Logic and control]
+ L --> REG[Clocked storage]
+ CLK[Clock] --> REG
+ REG --> O[Stored / displayed result]
+```
+
+**Your Makerchip simulation screenshot – Sequential calculator**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual sequential-calculator result screenshot.** |
 
 **Observation:** Observe how the output and stored values change across clock events. Compare the sequence with the intended operation of the calculator.
 
@@ -454,9 +592,25 @@ A pipelined Fibonacci design organizes the computation of Fibonacci terms across
 - The output timing depends on the number and arrangement of pipeline stages.
 - The initial values and reset behaviour depend on the actual implementation.
 
-**Simulation result – Pipelined Fibonacci**
+## Pipeline illustration – Fibonacci
 
-> **[Insert your pipelined-Fibonacci Makerchip screenshot here]**
+```mermaid
+flowchart LR
+ A[Previous terms] --> S1[Stage 1: prepare terms]
+ S1 --> R1[Pipeline register]
+ R1 --> S2[Stage 2: add terms]
+ S2 --> R2[Pipeline register]
+ R2 --> S3[Stage 3: next term]
+ S3 --> O[Sequence output]
+ CLK[Clock] -.-> R1
+ CLK -.-> R2
+```
+
+**Your Makerchip simulation screenshot – Pipelined Fibonacci**
+
+| Screenshot to be added |
+|---|
+| **Replace this box with your actual pipelined-Fibonacci result screenshot.** |
 
 **Observation:** Check that the generated values follow the Fibonacci recurrence and that the values appear according to the pipeline's clock-cycle timing. Account for any initial pipeline latency when interpreting the output.
 
@@ -536,3 +690,10 @@ Using Makerchip for simulation helps connect the theoretical principles with the
 - [ ] Check that all screenshots are readable in GitHub's README view.
 
 **Note:** The image spaces are intentional placeholders for your own simulation evidence. No simulation result has been invented or substituted.
+
+
+---
+
+## 12. Circuit and Pipeline Illustration Guide
+
+The Mermaid illustrations above are conceptual block diagrams intended to explain signal flow. They are not screenshots of the Makerchip implementation. Replace the clearly labelled screenshot boxes with the actual simulation evidence from your experiments. Keep the theory, diagram, simulation screenshot and observation together in each experiment section.
