@@ -160,8 +160,9 @@ flowchart LR
 ### 6.6 Code, Circuit Diagram and Simulation Evidence
 
 **Combined TL-Verilog code and circuit diagram and waveform screenshot**
-
 ![Uploading image.png…]()
+
+
 
 
 **Result analysis**
