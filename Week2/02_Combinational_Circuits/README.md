@@ -53,7 +53,7 @@ A Half Adder is called a "half" adder because it does not accept a carry input f
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
 
-### 5.3 Working Principle
+### 9.3 Working Principle
 
 The Half Adder performs the addition of two binary input bits. When both inputs are 0, the output Sum and Carry are 0. When only one input is 1, the Sum becomes 1 and the Carry remains 0. When both inputs are 1, the binary addition result is 10; therefore, Sum becomes 0 and Carry becomes 1.
 
@@ -71,18 +71,18 @@ flowchart LR
 
 ### 5.5 Circuit Diagram and Simulation Evidence
 
-**Half Adder circuit diagram **
+**Half Adder circuit diagram**
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/59ab35cc-271f-4043-b51c-b571cba25269" />
 
 
-**Makerchip waveform / simulation **
+**Makerchip waveform / simulation**
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/90dda417-03ef-46be-9c1d-4a1da1a0c021" />
 
 
 **Observation and result analysis**
 
-Record the applied values of A and B and note the corresponding Sum and Carry outputs. Compare the observed values with the truth table in Section 7.2. Explain how the XOR operation generates the Sum and the AND operation generates the Carry. Include only observations supported by the actual Makerchip simulation.
+Record the applied values of A and B and note the corresponding Sum and Carry outputs. Compare the observed values with the truth table in Section 5.2. Explain how the XOR operation generates the Sum and the AND operation generates the Carry. Include only observations supported by the actual Makerchip simulation.
 
 ## 6. Full Adder
 
@@ -124,7 +124,7 @@ flowchart LR
 
 ### 6.5 Circuit Diagram and Simulation Evidence
 
-**Full Adder circuit diagram **
+**Full Adder circuit diagram**
 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/b1f13771-955f-4c58-ac77-c63c6a40d00d" />
@@ -138,7 +138,7 @@ flowchart LR
 
 **Observation and result analysis**
 
-Record the applied values of A, B and Cin, and note the observed Sum and Cout. Compare the outputs with the Full Adder truth table in Section 7.2. Explain whether the observed values match the expected sum and carry for the tested combinations.
+Record the applied values of A, B and Cin, and note the observed Sum and Cout. Compare the outputs with the Full Adder truth table in Section 6.2. Explain whether the observed values match the expected sum and carry for the tested combinations.
 
 ## 7. Multiplexer (MUX)
 
@@ -150,7 +150,7 @@ A 2:1 MUX has two data inputs A and B, one select input S and one output Y.
 
 **Boolean expression:** `Y = (~S AND A) OR (S AND B)`
 
-### 9.2 Truth / Selection Table
+### 7.2 Truth / Selection Table
 
 | Select S | Output Y |
 |---:|---|
@@ -176,7 +176,7 @@ flowchart LR
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/cc75a8a1-3988-4845-a964-a73f0c0517d8" />
 
-**MUX waveform**
+**Makerchip waveform**
 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/8ce309e8-d331-4495-92e1-5f4222accbcc" />
@@ -198,11 +198,11 @@ Where:
 - b is the other perpendicular side.
 - c is the hypotenuse.
 
-### 9.2 Digital Working Principle
+### 8.2 Digital Working Principle
 
 A digital implementation can perform the required arithmetic using multiplication and addition blocks. For a verification-style design, the circuit may calculate a² and b², add the results and compare the sum with c². The exact operations and output depend on the supplied experiment code.
 
-### 9.3 Functional Block Diagram
+### 8.3 Functional Block Diagram
 
 ```mermaid
 flowchart TD
@@ -216,7 +216,7 @@ flowchart TD
  CMP --> OUT[Implemented result]
 ```
 
-### 9.4 Design Considerations
+### 8.4 Design Considerations
 
 - Operand widths must be sufficient for the input values.
 - Squaring can require a wider result than the original operand.
@@ -224,9 +224,9 @@ flowchart TD
 - The implementation may use fixed-width integer arithmetic.
 - The actual output should be interpreted according to the source code and signal widths.
 
-### 9.5 Functional Diagram and Simulation Evidence
+### 8.5 Functional Diagram and Simulation Evidence
 
-**waveform and circuit**
+**Combined circuit diagram and waveform screenshot**
 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/6530d6d1-ef5f-48fc-82da-81d8113cd98d" />
@@ -239,7 +239,7 @@ Record the input values used for the two perpendicular sides and hypotenuse, whe
 
 ## 9. FPGA Multiplication / FPGA Multiplier
 
-### 5.1 Theory
+### 9.1 Theory
 
 A multiplier is an arithmetic circuit that generates the product of two operands. In binary multiplication, each bit of one operand contributes a partial product. The partial products are shifted according to bit position and combined to produce the final result.
 
@@ -282,7 +282,7 @@ flowchart LR
 
 
 
-**Makerchip waveform **
+**Makerchip waveform**
 
 
 <img width="619" height="362" alt="WhatsApp Image 2026-12-31 at 8 00 21 PM" src="https://github.com/user-attachments/assets/2aa13fc3-8c47-4fd9-b9ed-d4baa25718b0" />
