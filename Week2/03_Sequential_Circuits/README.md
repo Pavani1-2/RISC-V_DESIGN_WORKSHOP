@@ -102,15 +102,23 @@ flowchart LR
 - The output may show an initial delay depending on the design.
 - Signal widths must be large enough for the Fibonacci values being represented; otherwise overflow or wraparound may occur.
 
-### 5.5 TL-Verilog and Simulation Evidence
+### 5.5 Code, Circuit Diagram and Simulation Evidence
 
-**Source code:** Insert the exact Fibonacci TL-Verilog source code used in Makerchip.
+**Combined TL-Verilog code and circuit diagram screenshot**
 
-**Simulation screenshot:** Insert the actual waveform and/or output view.
+[Insert the single screenshot containing the Fibonacci TL-Verilog code and its corresponding circuit / design diagram here.]
 
-**Observed sequence:** Record the values shown by the simulation in their observed order.
+**Makerchip waveform screenshot**
 
-**Result analysis:** Compare the observed sequence with the Fibonacci recurrence. Mention the reset and initial pipeline/state timing visible in the actual implementation.
+[Insert the actual Fibonacci simulation waveform screenshot here.]
+
+**Observed sequence**
+
+Record the Fibonacci values shown by the simulation in their observed order. Include the relevant cycle or timing information wherever it is visible in the waveform.
+
+**Result analysis**
+
+Compare the observed sequence with the Fibonacci recurrence relation. Explain how the two previously stored values are used to calculate the next term. Describe the reset, initial values and state-update timing based on the actual screenshot and experiment. Do not assume a particular starting cycle unless it is visible in the evidence.
 
 ## 6. Validity
 
@@ -152,15 +160,43 @@ flowchart LR
 - A valid signal does not itself describe the numerical value of the data.
 - The actual waveform should be used to identify the implemented behaviour.
 
-### 6.6 TL-Verilog and Simulation Evidence
+### 6.6 Code, Circuit Diagram and Simulation Evidence
 
-**Source code:** Insert the exact validity experiment TL-Verilog source code.
+**Combined TL-Verilog code and circuit diagram screenshot**
 
-**Simulation screenshot:** Insert the actual Makerchip waveform.
+[Insert the single screenshot containing the validity experiment TL-Verilog code and its corresponding circuit / design diagram here.]
 
-**Result analysis:** Identify the input-valid and output-valid signals, record their observed transitions and explain how they correspond to the associated data in the actual design.
+**Makerchip waveform screenshot**
 
-## 7. Simulation and Result Documentation
+[Insert the actual validity experiment waveform screenshot here.]
+
+**Result analysis**
+
+Identify the input-valid and output-valid signals in the waveform. Record their observed transitions and explain how they correspond to the associated data. Describe any visible delay between input validity and output validity according to the actual implementation. Use the combined code-and-diagram screenshot to explain the design structure.
+
+## 7. Sequential Design and Timing Analysis
+
+### 7.1 Role of Registers
+
+Registers are groups of flip-flops that store binary information. In sequential designs, registers preserve values from one clock event to the next. The stored values can be used by combinational logic to calculate the next state or produce an output. This combination of storage and logic forms the foundation of many synchronous digital systems.
+
+### 7.2 Reset and Initialisation
+
+Reset establishes a known starting condition for a sequential circuit. Depending on the design, reset may initialise registers, clear control signals or place the circuit into a defined state. Correct reset behaviour is important because uninitialised state can make early simulation outputs difficult to interpret.
+
+When documenting an experiment, identify the reset signal and the initial values visible in the code-and-diagram screenshot. Use the waveform to explain when the design begins producing meaningful outputs.
+
+### 7.3 Clock Cycles and Latency
+
+A clock cycle provides a timing reference for synchronous state updates. In a sequential design, an input may be accepted in one cycle and its corresponding output may become available in a later cycle. The number of cycles between acceptance and availability is commonly described as latency.
+
+The exact latency depends on the actual design. Use the waveform to identify the relationship between clock events, input changes, state updates and output changes rather than assuming a fixed number of cycles.
+
+### 7.4 State Retention and Data Dependency
+
+Sequential circuits retain information because later operations may depend on earlier values. In the Fibonacci experiment, the next result depends on the two preceding terms. In validity-based designs, control information must remain aligned with the data that it qualifies. These examples show why observing only a single instant is insufficient; the waveform must be examined across multiple cycles.
+
+## 8. Simulation and Result Documentation
 
 For each experiment, include:
 
@@ -183,7 +219,7 @@ For each experiment, include:
 | Observed behaviour | Record the waveform/output |
 | Verification | Explain whether the observation agrees |
 
-## 8. Learning Outcomes
+## 9. Learning Outcomes
 
 After completing these experiments, the learner should be able to:
 
@@ -196,11 +232,11 @@ After completing these experiments, the learner should be able to:
 - Interpret timing and state changes in simulation waveforms.
 - Document actual simulation observations accurately.
 
-## 9. Conclusion
+## 10. Conclusion
 
 The sequential-circuit topics introduce digital designs that depend on stored information and clock-controlled behaviour. Fibonacci generation demonstrates how previous values are retained and reused to calculate subsequent terms. Validity signalling demonstrates how control information identifies meaningful data as it moves through a design. The TL-Verilog source code and Makerchip waveforms should be used to explain and verify the exact behaviour of each experiment.
 
-## 10. References
+## 11. References
 
 1. Makerchip: https://makerchip.com/
 2. TL-Verilog resources: https://www.tl-x.org/
