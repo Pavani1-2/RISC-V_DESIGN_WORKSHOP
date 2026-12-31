@@ -1,4 +1,6 @@
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c1ce1f13-4776-448c-a308-0a116a359efb" /># RISC-V Architecture, Pipelining and Re-pipelining
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c1ce1f13-4776-448c-a308-0a116a359efb" />
+
+# RISC-V Architecture, Pipelining and Re-pipelining
 
 **Workshop:** RISC-V Design Workshop  
 **Week:** 02  
