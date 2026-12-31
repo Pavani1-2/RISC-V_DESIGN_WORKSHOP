@@ -74,11 +74,15 @@ flowchart LR
 
 **Full Adder circuit diagram placeholder**
 
-[Insert the actual Full Adder circuit diagram screenshot here.]
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/b1f13771-955f-4c58-ac77-c63c6a40d00d" />
+
 
 **Makerchip waveform / simulation screenshot placeholder**
 
-[Insert the actual Full Adder waveform or simulation screenshot here.]
+
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 21 23 PM" src="https://github.com/user-attachments/assets/8442bc73-194b-4290-87e1-4ee199931797" />
+
 
 **Observation and result analysis**
 
@@ -117,13 +121,13 @@ flowchart LR
 
 ### 6.5 Circuit Diagram and Simulation Evidence
 
-**MUX circuit diagram placeholder**
 
-[Insert the actual 2:1 MUX circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/cc75a8a1-3988-4845-a964-a73f0c0517d8" />
 
-**Makerchip waveform / simulation screenshot placeholder**
+**MUX waveform**
 
-[Insert the actual MUX waveform or simulation screenshot here.]
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/8ce309e8-d331-4495-92e1-5f4222accbcc" />
 
 **Observation and result analysis**
 
@@ -170,13 +174,12 @@ flowchart TD
 
 ### 7.5 Functional Diagram and Simulation Evidence
 
-**Functional / datapath diagram placeholder**
+**waveform and circuit**
 
-[Insert the actual Pythagorean computation circuit or datapath diagram screenshot here.]
 
-**Makerchip waveform / simulation screenshot placeholder**
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/6530d6d1-ef5f-48fc-82da-81d8113cd98d" />
 
-[Insert the actual Pythagorean experiment waveform or simulation screenshot here.]
+
 
 **Observation and result analysis**
 
@@ -223,13 +226,11 @@ flowchart LR
 
 ### 8.6 Multiplier Diagram and Simulation Evidence
 
-**Multiplier block diagram placeholder**
 
-[Insert the actual FPGA multiplier circuit or datapath diagram screenshot here.]
+**Makerchip waveform **
 
-**Makerchip waveform / simulation screenshot placeholder**
 
-[Insert the actual multiplier waveform or simulation screenshot here.]
+
 
 **Observation and result analysis**
 
