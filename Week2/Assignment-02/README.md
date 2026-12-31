@@ -332,7 +332,8 @@ The pipeline architecture diagram illustrates the organization of the arithmetic
 
 The first stage calculates the sum of A and B. The second stage uses the intermediate sum to perform multiplication with C and addition of D. The diagram should make the order of the operations and the movement of the intermediate result clear.
 
-**Insert the Pipeline Diagram screenshot below this heading.**
+<img width="1550" height="765" alt="image" src="https://github.com/user-attachments/assets/4ff95bec-2d04-4192-86a9-a2a778e246cf" />
+
 
 ### 11.3 Simulation Waveform
 
