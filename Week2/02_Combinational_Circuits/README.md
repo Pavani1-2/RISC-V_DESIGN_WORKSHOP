@@ -1,0 +1,252 @@
+# Combinational Circuits – Design and Simulation Using TL-Verilog
+
+**Workshop:** RISC-V Design Workshop  
+**Week:** 02  
+**Platform:** Makerchip  
+**HDL:** TL-Verilog
+
+## 1. Introduction
+
+A combinational circuit is a digital circuit in which the output is determined by the present input values. It does not rely on stored previous state to determine its functional output. Combinational circuits are built from logic gates and are used in arithmetic units, data-selection paths, calculators and processor datapaths.
+
+This document covers the Full Adder, Multiplexer, Pythagorean-theorem computation and FPGA multiplication experiments.
+
+## 2. Aim
+
+To understand the theory and operation of selected combinational circuits, implement the designs using TL-Verilog and examine their behaviour through Makerchip simulation.
+
+## 3. Objectives
+
+- Understand the characteristics of combinational logic.
+- Study arithmetic addition using a Full Adder.
+- Understand data selection using a MUX.
+- Explore arithmetic computation using multiplication and addition.
+- Understand the datapath of a multiplier.
+- Compare actual simulation outputs with theoretical expectations.
+
+## 4. Combinational Circuit Fundamentals
+
+A combinational circuit can be represented as a function of its current inputs:
+
+`Y = f(A, B, ...)`
+
+The output changes in response to changes in the inputs, subject to the propagation delay of the implemented logic. There is no functional state memory in a purely combinational block.
+
+## 5. Full Adder
+
+### 5.1 Theory
+
+A Full Adder is a combinational circuit that adds three one-bit values: A, B and carry-in (Cin). It generates a one-bit Sum and a carry-out (Cout).
+
+**Sum equation:** `Sum = A XOR B XOR Cin`
+
+**Carry equation:** `Cout = (A AND B) OR (A AND Cin) OR (B AND Cin)`
+
+### 5.2 Truth Table
+
+| A | B | Cin | Sum | Cout |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 1 | 1 | 0 |
+| 0 | 1 | 0 | 1 | 0 |
+| 0 | 1 | 1 | 0 | 1 |
+| 1 | 0 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 0 | 0 | 1 |
+| 1 | 1 | 1 | 1 | 1 |
+
+### 5.3 Working Principle
+
+The circuit adds the three input bits. The Sum output represents the least significant bit of the total, while Cout represents the carry generated when the total is greater than one. A Full Adder can be constructed using two XOR gates, two AND gates and one OR gate.
+
+### 5.4 Block Diagram
+
+```mermaid
+flowchart LR
+ A((A)) --> FA[Full Adder]
+ B((B)) --> FA
+ CI((Carry in)) --> FA
+ FA --> S((Sum))
+ FA --> CO((Carry out))
+```
+
+### 5.5 TL-Verilog and Simulation Evidence
+
+**Source code:** Insert the exact Full Adder TL-Verilog source code used in Makerchip.
+
+**Simulation screenshot:** Insert the actual waveform or output screenshot.
+
+**Result analysis:** Record the input combination and observed Sum and Cout. Compare both outputs with the truth table.
+
+## 6. Multiplexer (MUX)
+
+### 6.1 Theory
+
+A multiplexer is a combinational data-selection circuit. It selects one of several input signals and connects the selected signal to a single output. The selection is controlled by select lines.
+
+A 2:1 MUX has two data inputs A and B, one select input S and one output Y.
+
+**Boolean expression:** `Y = (~S AND A) OR (S AND B)`
+
+### 6.2 Truth / Selection Table
+
+| Select S | Output Y |
+|---:|---|
+| 0 | A |
+| 1 | B |
+
+### 6.3 Working Principle
+
+When S is 0, the MUX forwards A to the output. When S is 1, it forwards B. The MUX therefore provides controlled selection between two data sources.
+
+### 6.4 Block Diagram
+
+```mermaid
+flowchart LR
+ A((Data A)) --> M[2:1 MUX]
+ B((Data B)) --> M
+ S((Select S)) --> M
+ M --> Y((Output Y))
+```
+
+### 6.5 TL-Verilog and Simulation Evidence
+
+**Source code:** Insert the exact MUX TL-Verilog source code.
+
+**Simulation screenshot:** Insert the actual Makerchip waveform or output screenshot.
+
+**Result analysis:** Record the values of A, B and S and verify that Y follows the selected input.
+
+## 7. Pythagorean-Theorem Computation
+
+### 7.1 Theory
+
+The Pythagorean theorem describes the relationship between the sides of a right-angled triangle. The square of the hypotenuse is equal to the sum of the squares of the two perpendicular sides.
+
+`a² + b² = c²`
+
+Where:
+- a is one perpendicular side.
+- b is the other perpendicular side.
+- c is the hypotenuse.
+
+### 7.2 Digital Working Principle
+
+A digital implementation can perform the required arithmetic using multiplication and addition blocks. For a verification-style design, the circuit may calculate a² and b², add the results and compare the sum with c². The exact operations and output depend on the supplied experiment code.
+
+### 7.3 Functional Block Diagram
+
+```mermaid
+flowchart TD
+ A[Input side a] --> MA[Multiply a by a]
+ B[Input side b] --> MB[Multiply b by b]
+ C[Input hypotenuse c] --> MC[Multiply c by c]
+ MA --> ADD[Add a squared and b squared]
+ MB --> ADD
+ ADD --> CMP[Compare with c squared]
+ MC --> CMP
+ CMP --> OUT[Implemented result]
+```
+
+### 7.4 Design Considerations
+
+- Operand widths must be sufficient for the input values.
+- Squaring can require a wider result than the original operand.
+- Addition may require an additional carry bit.
+- The implementation may use fixed-width integer arithmetic.
+- The actual output should be interpreted according to the source code and signal widths.
+
+### 7.5 TL-Verilog and Simulation Evidence
+
+**Source code:** Insert the exact Pythagorean experiment source code.
+
+**Block diagram:** Use the conceptual diagram above or replace it with the actual design diagram.
+
+**Simulation screenshot:** Insert the actual Makerchip output and waveform.
+
+**Result analysis:** Record the input side values, expected mathematical relationship and observed output. Do not claim a successful verification unless the simulation demonstrates it.
+
+## 8. FPGA Multiplication / FPGA Multiplier
+
+### 8.1 Theory
+
+A multiplier is an arithmetic circuit that generates the product of two operands. In binary multiplication, each bit of one operand contributes a partial product. The partial products are shifted according to bit position and combined to produce the final result.
+
+FPGA implementations may use configurable logic resources, dedicated arithmetic blocks or a combination of both, depending on the device and synthesis mapping.
+
+### 8.2 Mathematical Representation
+
+`P = A × B`
+
+For two unsigned n-bit operands, the full product may require up to 2n bits. Signed multiplication requires the appropriate signed representation and interpretation.
+
+### 8.3 Working Principle
+
+1. Apply the two operands to the multiplier inputs.
+2. Generate partial products or use the multiplication operator supported by the design.
+3. Combine the partial products through arithmetic logic.
+4. Present the product at the output.
+5. Check the observed product against the expected arithmetic value.
+
+### 8.4 Functional Block Diagram
+
+```mermaid
+flowchart LR
+ A[Operand A] --> MUL[Multiplier]
+ B[Operand B] --> MUL
+ MUL --> P[Product P]
+```
+
+### 8.5 Design Considerations
+
+- Input operand width.
+- Signed or unsigned interpretation.
+- Product output width.
+- Overflow and truncation behaviour.
+- Timing and implementation resources.
+
+### 8.6 TL-Verilog and Simulation Evidence
+
+**Source code:** Insert the exact FPGA multiplier TL-Verilog source code.
+
+**Simulation screenshot:** Insert the actual Makerchip waveform or output screenshot.
+
+**Result analysis:** Record the operands, expected product and observed output. Explain any width, sign or truncation behaviour that applies to the experiment.
+
+## 9. Overall Simulation and Verification
+
+For every experiment, include the following evidence directly below its explanation:
+
+1. Exact TL-Verilog source code.
+2. Circuit or functional block diagram.
+3. Actual Makerchip waveform or output screenshot.
+4. Input values used for the test.
+5. Expected output calculated from the theory.
+6. Observed output from the simulation.
+7. A short comparison explaining whether the observation agrees with the expected behaviour.
+
+Do not substitute an illustrative block diagram for a simulation screenshot. The diagrams in this README explain the conceptual signal flow; the simulation evidence must come from the actual experiment.
+
+## 10. Learning Outcomes
+
+After completing these experiments, the learner should be able to:
+
+- Explain the difference between combinational and sequential logic.
+- Describe Full Adder sum and carry generation.
+- Explain how a MUX selects data using a select signal.
+- Translate a mathematical relationship into an arithmetic datapath.
+- Explain the basic operation of binary multiplication.
+- Identify operand-width and product-width requirements.
+- Describe the input, processing and output paths using block diagrams.
+- Interpret Makerchip simulation outputs and compare them with theoretical calculations.
+
+## 11. Conclusion
+
+The combinational-circuit experiments demonstrate how digital logic performs arithmetic and data-selection operations. The Full Adder introduces binary addition with carry, while the MUX demonstrates controlled data selection. The Pythagorean-theorem and multiplier experiments show how mathematical operations can be represented as hardware datapaths. TL-Verilog implementation and simulation provide a practical way to examine these concepts and verify the observed behaviour.
+
+## 12. References
+
+1. Makerchip: https://makerchip.com/
+2. TL-Verilog resources: https://www.tl-x.org/
+3. M. Morris Mano and Michael D. Ciletti, *Digital Design*, Pearson.
+4. Workshop experiment material and notes.
