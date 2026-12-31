@@ -9,7 +9,7 @@
 
 A combinational circuit is a digital circuit in which the output is determined by the present input values. It does not rely on stored previous state to determine its functional output. Combinational circuits are built from logic gates and are used in arithmetic units, data-selection paths, calculators and processor datapaths.
 
-This document covers the Full Adder, Multiplexer, Pythagorean-theorem computation and FPGA multiplication experiments.
+This document covers the Half Adder, Full Adder, Multiplexer, Pythagorean-theorem computation and FPGA multiplication experiments.
 
 ## 2. Aim
 
@@ -34,7 +34,7 @@ The output changes in response to changes in the inputs, subject to the propagat
 
 ## 5. Half Adder
 
-### 9.1 Theory
+### 5.1 Theory
 
 A Half Adder is a basic combinational arithmetic circuit used to add two single-bit binary inputs, A and B. It produces two outputs: Sum (S) and Carry (C). The Sum output represents the least significant bit of the addition, while the Carry output indicates whether the addition generates a carry to the next bit position.
 
@@ -44,7 +44,7 @@ A Half Adder is called a "half" adder because it does not accept a carry input f
 
 **Carry equation:** `C = A AND B`
 
-### 9.2 Truth Table
+### 5.2 Truth Table
 
 | A | B | Sum (S) | Carry (C) |
 |---:|---:|---:|---:|
@@ -53,13 +53,13 @@ A Half Adder is called a "half" adder because it does not accept a carry input f
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
 
-### 9.3 Working Principle
+### 5.3 Working Principle
 
 The Half Adder performs the addition of two binary input bits. When both inputs are 0, the output Sum and Carry are 0. When only one input is 1, the Sum becomes 1 and the Carry remains 0. When both inputs are 1, the binary addition result is 10; therefore, Sum becomes 0 and Carry becomes 1.
 
 The circuit can be implemented using one XOR gate to generate the Sum and one AND gate to generate the Carry. Both outputs are produced from the same two input signals.
 
-### 9.4 Block Diagram
+### 5.4 Block Diagram
 
 ```mermaid
 flowchart LR
@@ -69,7 +69,7 @@ flowchart LR
  HA --> C((Carry))
 ```
 
-### 9.5 Circuit Diagram and Simulation Evidence
+### 5.5 Circuit Diagram and Simulation Evidence
 
 **Half Adder circuit diagram **
 
@@ -86,7 +86,7 @@ Record the applied values of A and B and note the corresponding Sum and Carry ou
 
 ## 6. Full Adder
 
-### 9.1 Theory
+### 6.1 Theory
 
 A Full Adder is a combinational circuit that adds three one-bit values: A, B and carry-in (Cin). It generates a one-bit Sum and a carry-out (Cout).
 
@@ -94,7 +94,7 @@ A Full Adder is a combinational circuit that adds three one-bit values: A, B and
 
 **Carry equation:** `Cout = (A AND B) OR (A AND Cin) OR (B AND Cin)`
 
-### 9.2 Truth Table
+### 6.2 Truth Table
 
 | A | B | Cin | Sum | Cout |
 |---:|---:|---:|---:|---:|
@@ -107,11 +107,11 @@ A Full Adder is a combinational circuit that adds three one-bit values: A, B and
 | 1 | 1 | 0 | 0 | 1 |
 | 1 | 1 | 1 | 1 | 1 |
 
-### 9.3 Working Principle
+### 6.3 Working Principle
 
 The circuit adds the three input bits. The Sum output represents the least significant bit of the total, while Cout represents the carry generated when the total is greater than one. A Full Adder can be constructed using two XOR gates, two AND gates and one OR gate.
 
-### 9.4 Block Diagram
+### 6.4 Block Diagram
 
 ```mermaid
 flowchart LR
@@ -122,7 +122,7 @@ flowchart LR
  FA --> CO((Carry out))
 ```
 
-### 9.5 Circuit Diagram and Simulation Evidence
+### 6.5 Circuit Diagram and Simulation Evidence
 
 **Full Adder circuit diagram **
 
@@ -142,7 +142,7 @@ Record the applied values of A, B and Cin, and note the observed Sum and Cout. C
 
 ## 7. Multiplexer (MUX)
 
-### 9.1 Theory
+### 7.1 Theory
 
 A multiplexer is a combinational data-selection circuit. It selects one of several input signals and connects the selected signal to a single output. The selection is controlled by select lines.
 
@@ -157,11 +157,11 @@ A 2:1 MUX has two data inputs A and B, one select input S and one output Y.
 | 0 | A |
 | 1 | B |
 
-### 9.3 Working Principle
+### 7.3 Working Principle
 
 When S is 0, the MUX forwards A to the output. When S is 1, it forwards B. The MUX therefore provides controlled selection between two data sources.
 
-### 9.4 Block Diagram
+### 7.4 Block Diagram
 
 ```mermaid
 flowchart LR
@@ -171,7 +171,7 @@ flowchart LR
  M --> Y((Output Y))
 ```
 
-### 9.5 Circuit Diagram and Simulation Evidence
+### 7.5 Circuit Diagram and Simulation Evidence
 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/cc75a8a1-3988-4845-a964-a73f0c0517d8" />
@@ -187,7 +187,7 @@ Record the values applied to data inputs A and B and select input S. Check wheth
 
 ## 8. Pythagorean-Theorem Computation
 
-### 9.1 Theory
+### 8.1 Theory
 
 The Pythagorean theorem describes the relationship between the sides of a right-angled triangle. The square of the hypotenuse is equal to the sum of the squares of the two perpendicular sides.
 
@@ -239,7 +239,7 @@ Record the input values used for the two perpendicular sides and hypotenuse, whe
 
 ## 9. FPGA Multiplication / FPGA Multiplier
 
-### 9.1 Theory
+### 5.1 Theory
 
 A multiplier is an arithmetic circuit that generates the product of two operands. In binary multiplication, each bit of one operand contributes a partial product. The partial products are shifted according to bit position and combined to produce the final result.
 
@@ -251,7 +251,7 @@ FPGA implementations may use configurable logic resources, dedicated arithmetic 
 
 For two unsigned n-bit operands, the full product may require up to 2n bits. Signed multiplication requires the appropriate signed representation and interpretation.
 
-### 9.3 Working Principle
+### 5.3 Working Principle
 
 1. Apply the two operands to the multiplier inputs.
 2. Generate partial products or use the multiplication operator supported by the design.
@@ -285,7 +285,7 @@ flowchart LR
 **Makerchip waveform **
 
 
-![Uploading image.png…]()
+<!-- Add the actual Makerchip waveform screenshot here. -->
 
 
 
@@ -335,19 +335,19 @@ The combinational-circuit experiments demonstrate how digital logic performs ari
 
 The experiments in this section follow a common digital-design workflow. Each design begins with a functional requirement, which is converted into a logical or arithmetic representation, implemented in TL-Verilog and examined through simulation. The source code is already maintained separately; this README focuses on the theory, diagrams, waveforms and result discussion.
 
-### 15.1 Understand the Functional Requirement
+### 14.1 Understand the Functional Requirement
 
 Identify the purpose of the circuit and the role of every input and output. For arithmetic circuits, determine the operands, operation and expected result. For selection circuits, identify the data inputs and control signals.
 
-### 15.2 Develop the Logic or Arithmetic Representation
+### 14.2 Develop the Logic or Arithmetic Representation
 
 Use a truth table, Boolean expression or mathematical equation to describe the expected behaviour. This representation acts as a reference during implementation and verification.
 
-### 15.3 Implement the Design in TL-Verilog
+### 14.3 Implement the Design in TL-Verilog
 
 The TL-Verilog implementation for each experiment is maintained separately in the project. Ensure that the implementation uses meaningful signal names and appropriate signal widths. This README does not repeat the source code; it provides the theoretical explanation and space for the corresponding circuit diagrams and simulation waveforms.
 
-### 15.4 Simulate and Inspect the Outputs
+### 14.4 Simulate and Inspect the Outputs
 
 Run the design in Makerchip and inspect the generated waveform or output view. Check the input values and corresponding outputs carefully. A simulation screenshot should clearly show the relevant signals and enough information to understand the test.
 
@@ -409,7 +409,8 @@ Use the following table to document the tests performed for each experiment. Add
 
 | Experiment | Input values / control | Expected output | Observed output | Verification status |
 |---|---|---|---|---|
-| Half Adder | [Enter A, B] | [Enter Sum, Carry] | [Enter simulation output] | [Verified / Needs review] |\n| Full Adder | [Enter A, B, Cin] | [Enter Sum, Cout] | [Enter simulation output] | [Verified / Needs review] |
+| Half Adder | [Enter A, B] | [Enter Sum, Carry] | [Enter simulation output] | [Verified / Needs review] |
+| Full Adder | [Enter A, B, Cin] | [Enter Sum, Cout] | [Enter simulation output] | [Verified / Needs review] |
 | 2:1 MUX | [Enter A, B, S] | [Enter Y] | [Enter simulation output] | [Verified / Needs review] |
 | Pythagorean computation | [Enter actual operands] | [Enter calculated result] | [Enter simulation output] | [Verified / Needs review] |
 | FPGA multiplication | [Enter operands] | [Enter product] | [Enter simulation output] | [Verified / Needs review] |
