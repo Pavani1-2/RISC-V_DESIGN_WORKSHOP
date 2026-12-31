@@ -226,9 +226,14 @@ flowchart LR
 
 ### 8.6 Multiplier Diagram and Simulation Evidence
 
+<img width="602" height="293" alt="image" src="https://github.com/user-attachments/assets/d53b30c8-d688-4bc2-9f8d-3f2de3635bf4" />
+
+
 
 **Makerchip waveform **
 
+
+![Uploading image.png…]()
 
 
 
