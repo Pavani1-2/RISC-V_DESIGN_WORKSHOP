@@ -197,13 +197,14 @@ Sequential circuits retain information because later operations may depend on ea
 
 For each experiment, include the evidence in the same layout used in the workshop:
 
-1. One combined screenshot containing the TL-Verilog source code and its circuit/design diagram.
-2. A separate actual Makerchip waveform screenshot.
-4. Initial/reset conditions used.
-5. Important input and state signals.
-6. Observed output sequence or validity transitions.
-7. Explanation of the observed timing.
-8. Comparison with the expected theoretical behaviour.
+1. Review the TL-Verilog source code used for the experiment.
+2. Examine the circuit/design diagram. For the Fibonacci experiment, the code and diagram are shown together; for the Validity experiment, the code, diagram, and waveform are included in one combined screenshot.
+3. Inspect the simulation waveform. The Fibonacci experiment has a separate waveform screenshot, while the Validity experiment includes its waveform in the combined screenshot.
+4. Identify the initial and reset conditions used.
+5. Identify the important input and state signals.
+6. Observe the output sequence or validity transitions.
+7. Explain the timing behaviour shown by the simulation.
+8. Compare the observed results with the expected theoretical behaviour.
 
 ### Suggested Result Table
 
