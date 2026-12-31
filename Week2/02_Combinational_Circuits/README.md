@@ -70,15 +70,7 @@ flowchart LR
  FA --> CO((Carry out))
 ```
 
-### 5.5 Experiment Code, Circuit Diagram and Simulation Evidence
-
-**TL-Verilog source code**
-
-Paste the exact Full Adder source code used in Makerchip below. Include the complete program and preserve the signal names and widths from your experiment.
-
-```tlv
-// Paste the actual Full Adder TL-Verilog code here.
-```
+### 5.5 Circuit Diagram and Simulation Evidence
 
 **Full Adder circuit diagram placeholder**
 
@@ -123,15 +115,7 @@ flowchart LR
  M --> Y((Output Y))
 ```
 
-### 6.5 Experiment Code, Circuit Diagram and Simulation Evidence
-
-**TL-Verilog source code**
-
-Paste the exact 2:1 MUX source code used in Makerchip below. Include the complete program and preserve the signal names and widths from your experiment.
-
-```tlv
-// Paste the actual 2:1 MUX TL-Verilog code here.
-```
+### 6.5 Circuit Diagram and Simulation Evidence
 
 **MUX circuit diagram placeholder**
 
@@ -184,15 +168,7 @@ flowchart TD
 - The implementation may use fixed-width integer arithmetic.
 - The actual output should be interpreted according to the source code and signal widths.
 
-### 7.5 Experiment Code, Functional Diagram and Simulation Evidence
-
-**TL-Verilog source code**
-
-Paste the exact Pythagorean-theorem experiment source code used in Makerchip below. Include the complete program and preserve the original signal names and widths.
-
-```tlv
-// Paste the actual Pythagorean-theorem TL-Verilog code here.
-```
+### 7.5 Functional Diagram and Simulation Evidence
 
 **Functional / datapath diagram placeholder**
 
@@ -245,15 +221,7 @@ flowchart LR
 - Overflow and truncation behaviour.
 - Timing and implementation resources.
 
-### 8.6 Experiment Code, Multiplier Diagram and Simulation Evidence
-
-**TL-Verilog source code**
-
-Paste the exact FPGA multiplication / multiplier source code used in Makerchip below. Include the complete program and preserve the original signal names and widths.
-
-```tlv
-// Paste the actual FPGA multiplier TL-Verilog code here.
-```
+### 8.6 Multiplier Diagram and Simulation Evidence
 
 **Multiplier block diagram placeholder**
 
@@ -271,13 +239,12 @@ Record the two input operands, the expected product and the output observed in M
 
 For every experiment, include the following evidence directly below its explanation:
 
-1. Exact TL-Verilog source code.
-2. Circuit or functional block diagram.
-3. Actual Makerchip waveform or output screenshot.
-4. Input values used for the test.
-5. Expected output calculated from the theory.
-6. Observed output from the simulation.
-7. A short comparison explaining whether the observation agrees with the expected behaviour.
+1. Circuit or functional block diagram.
+2. Actual Makerchip waveform or output screenshot.
+3. Input values used for the test.
+4. Expected output calculated from the theory.
+5. Observed output from the simulation.
+6. A short comparison explaining whether the observation agrees with the expected behaviour.
 
 Do not substitute an illustrative block diagram for a simulation screenshot. The diagrams in this README explain the conceptual signal flow; the simulation evidence must come from the actual experiment.
 
@@ -400,7 +367,7 @@ Combinational logic is used throughout digital hardware. Examples include:
 
 To make the experiment record clear and reproducible:
 
-- Place each experiment's source code, actual diagram and waveform under its corresponding experiment heading.
+- Place each experiment's actual diagram and waveform under its corresponding experiment heading. The source code is maintained separately and does not need to be repeated in this README.
 - Use readable screenshots in which signal names and values can be identified.
 - Keep the actual experimental evidence separate from conceptual diagrams provided for explanation.
 - Mention the test inputs and explain why they were selected.
