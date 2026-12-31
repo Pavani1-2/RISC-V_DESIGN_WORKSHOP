@@ -201,12 +201,9 @@ These expressions describe the expected Boolean operations. The exact signal nam
 
 ### 6.2 Complete TL-Verilog Source Code
 
-**Code insertion placeholder:** Paste the complete TL-Verilog program used for the combined logic-gates experiment in the code block below. Include the full program only once. Do not split it into six separate code listings.
 
-```tlv
-// Paste the complete TL-Verilog code for all six logic gates here.
-// The code should include the common inputs and all six gate outputs.
-```
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/5487dd61-a06c-48a5-a9a2-7925a95871d7" />
 
 ### 6.3 Code Explanation
 
@@ -238,11 +235,13 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Circuit diagram**
 
-[Insert the actual AND gate circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/5656da8b-be61-4a67-ae23-0e89cfbef098" />
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual AND gate waveform screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 05 52 PM" src="https://github.com/user-attachments/assets/443399d9-4244-48b3-8d73-ec80cb70a62c" />
+
 
 **Observation and analysis:** Examine the waveform for the four possible input combinations. Verify that the output becomes 1 only for A = 1 and B = 1. Compare the observed output with the AND truth table in Section 4.1.
 
@@ -252,11 +251,13 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Circuit diagram**
 
-[Insert the actual OR gate circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 03 07 PM" src="https://github.com/user-attachments/assets/71853499-5144-4330-aa7f-09e9b9dd8a23" />
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual OR gate waveform screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 02 41 PM" src="https://github.com/user-attachments/assets/4a296dfa-9352-48a3-b630-8df9e0fa85ce" />
+
 
 **Observation and analysis:** Check the output for each input combination. Confirm that the output is 0 for A = 0 and B = 0, and 1 for the remaining combinations. Compare the waveform with the OR truth table in Section 4.2.
 
@@ -266,11 +267,13 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Circuit diagram**
 
-[Insert the actual NAND gate circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/50bc2c09-3085-4646-93fc-16c294845155" />
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual NAND gate waveform screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 6 59 53 PM" src="https://github.com/user-attachments/assets/e095fefe-f066-4067-88b8-c3cb79f9af5c" />
+
 
 **Observation and analysis:** Observe the output transitions as the input values change. Verify that the output is 0 only for A = 1 and B = 1. Compare the result with the NAND truth table in Section 4.3.
 
@@ -278,13 +281,14 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Theory recap:** NOR is the complement of the OR operation. It produces a HIGH output only when both input signals are LOW.
 
-**Circuit diagram**
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 6 35 07 PM" src="https://github.com/user-attachments/assets/4202b9e0-69b2-4a3c-ad42-76b0e9da687a" />
 
-[Insert the actual NOR gate circuit diagram screenshot here.]
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual NOR gate waveform screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 6 34 47 PM" src="https://github.com/user-attachments/assets/1b6958e4-dd20-4809-a4ca-84e2a67ecb02" />
+
 
 **Observation and analysis:** Check whether the output remains LOW whenever at least one input is HIGH. Confirm that the output becomes 1 only for the input combination A = 0 and B = 0. Compare the waveform with the NOR truth table in Section 4.4.
 
@@ -294,11 +298,13 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Circuit diagram**
 
-[Insert the actual XOR gate circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 6 14 17 PM" src="https://github.com/user-attachments/assets/890ce38b-276a-4a7a-ba97-da9d10ffa20a" />
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual XOR gate waveform screenshot here.]
+<img width="1600" height="940" alt="WhatsApp Image 2026-12-30 at 6 13 27 PM" src="https://github.com/user-attachments/assets/ee23162d-3307-4dc4-b766-b9cd274aa99d" />
+
 
 **Observation and analysis:** Inspect the waveform for both equal and unequal input combinations. Verify that the output is HIGH for 01 and 10, and LOW for 00 and 11. Compare the observed behaviour with the XOR truth table in Section 4.5.
 
@@ -308,11 +314,17 @@ The source code is common to all six gates, but the circuit diagrams and simulat
 
 **Circuit diagram**
 
-[Insert the actual XNOR gate circuit diagram screenshot here.]
+
+
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 11 52 PM" src="https://github.com/user-attachments/assets/05f4b5b2-e4b3-463a-8859-39cf621e3bd2" />
+
 
 **Makerchip waveform / simulation result**
 
-[Insert the actual XNOR gate waveform screenshot here.]
+
+<img width="1600" height="940" alt="image" src="https://github.com/user-attachments/assets/a75b12d8-e35d-47b5-b6d3-87e994308d2b" />
+
+
 
 **Observation and analysis:** Check the output for all four input combinations. Verify that the output is HIGH for 00 and 11, and LOW for 01 and 10. Compare the waveform with the XNOR truth table in Section 4.6.
 
