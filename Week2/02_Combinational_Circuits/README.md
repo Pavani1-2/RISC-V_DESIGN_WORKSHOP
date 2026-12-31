@@ -70,13 +70,27 @@ flowchart LR
  FA --> CO((Carry out))
 ```
 
-### 5.5 TL-Verilog and Simulation Evidence
+### 5.5 Experiment Code, Circuit Diagram and Simulation Evidence
 
-**Source code:** Insert the exact Full Adder TL-Verilog source code used in Makerchip.
+**TL-Verilog source code**
 
-**Simulation screenshot:** Insert the actual waveform or output screenshot.
+Paste the exact Full Adder source code used in Makerchip below. Include the complete program and preserve the signal names and widths from your experiment.
 
-**Result analysis:** Record the input combination and observed Sum and Cout. Compare both outputs with the truth table.
+```tlv
+// Paste the actual Full Adder TL-Verilog code here.
+```
+
+**Full Adder circuit diagram placeholder**
+
+[Insert the actual Full Adder circuit diagram screenshot here.]
+
+**Makerchip waveform / simulation screenshot placeholder**
+
+[Insert the actual Full Adder waveform or simulation screenshot here.]
+
+**Observation and result analysis**
+
+Record the applied values of A, B and Cin, and note the observed Sum and Cout. Compare the outputs with the Full Adder truth table in Section 5.2. Explain whether the observed values match the expected sum and carry for the tested combinations.
 
 ## 6. Multiplexer (MUX)
 
@@ -109,13 +123,27 @@ flowchart LR
  M --> Y((Output Y))
 ```
 
-### 6.5 TL-Verilog and Simulation Evidence
+### 6.5 Experiment Code, Circuit Diagram and Simulation Evidence
 
-**Source code:** Insert the exact MUX TL-Verilog source code.
+**TL-Verilog source code**
 
-**Simulation screenshot:** Insert the actual Makerchip waveform or output screenshot.
+Paste the exact 2:1 MUX source code used in Makerchip below. Include the complete program and preserve the signal names and widths from your experiment.
 
-**Result analysis:** Record the values of A, B and S and verify that Y follows the selected input.
+```tlv
+// Paste the actual 2:1 MUX TL-Verilog code here.
+```
+
+**MUX circuit diagram placeholder**
+
+[Insert the actual 2:1 MUX circuit diagram screenshot here.]
+
+**Makerchip waveform / simulation screenshot placeholder**
+
+[Insert the actual MUX waveform or simulation screenshot here.]
+
+**Observation and result analysis**
+
+Record the values applied to data inputs A and B and select input S. Check whether the output Y follows A when S is 0 and follows B when S is 1. Compare the observed output with the selection table in Section 6.2.
 
 ## 7. Pythagorean-Theorem Computation
 
@@ -156,15 +184,27 @@ flowchart TD
 - The implementation may use fixed-width integer arithmetic.
 - The actual output should be interpreted according to the source code and signal widths.
 
-### 7.5 TL-Verilog and Simulation Evidence
+### 7.5 Experiment Code, Functional Diagram and Simulation Evidence
 
-**Source code:** Insert the exact Pythagorean experiment source code.
+**TL-Verilog source code**
 
-**Block diagram:** Use the conceptual diagram above or replace it with the actual design diagram.
+Paste the exact Pythagorean-theorem experiment source code used in Makerchip below. Include the complete program and preserve the original signal names and widths.
 
-**Simulation screenshot:** Insert the actual Makerchip output and waveform.
+```tlv
+// Paste the actual Pythagorean-theorem TL-Verilog code here.
+```
 
-**Result analysis:** Record the input side values, expected mathematical relationship and observed output. Do not claim a successful verification unless the simulation demonstrates it.
+**Functional / datapath diagram placeholder**
+
+[Insert the actual Pythagorean computation circuit or datapath diagram screenshot here.]
+
+**Makerchip waveform / simulation screenshot placeholder**
+
+[Insert the actual Pythagorean experiment waveform or simulation screenshot here.]
+
+**Observation and result analysis**
+
+Record the input values used for the two perpendicular sides and hypotenuse, where applicable. Write the expected mathematical calculation and compare it with the output shown by the simulation. Explain the result according to the actual implementation; do not claim verification unless the simulation supports it.
 
 ## 8. FPGA Multiplication / FPGA Multiplier
 
@@ -205,13 +245,27 @@ flowchart LR
 - Overflow and truncation behaviour.
 - Timing and implementation resources.
 
-### 8.6 TL-Verilog and Simulation Evidence
+### 8.6 Experiment Code, Multiplier Diagram and Simulation Evidence
 
-**Source code:** Insert the exact FPGA multiplier TL-Verilog source code.
+**TL-Verilog source code**
 
-**Simulation screenshot:** Insert the actual Makerchip waveform or output screenshot.
+Paste the exact FPGA multiplication / multiplier source code used in Makerchip below. Include the complete program and preserve the original signal names and widths.
 
-**Result analysis:** Record the operands, expected product and observed output. Explain any width, sign or truncation behaviour that applies to the experiment.
+```tlv
+// Paste the actual FPGA multiplier TL-Verilog code here.
+```
+
+**Multiplier block diagram placeholder**
+
+[Insert the actual FPGA multiplier circuit or datapath diagram screenshot here.]
+
+**Makerchip waveform / simulation screenshot placeholder**
+
+[Insert the actual multiplier waveform or simulation screenshot here.]
+
+**Observation and result analysis**
+
+Record the two input operands, the expected product and the output observed in Makerchip. Mention whether the design uses signed or unsigned values, if applicable, and note any output-width or truncation behaviour visible in the experiment. Compare the observed product with the expected arithmetic result.
 
 ## 9. Overall Simulation and Verification
 
