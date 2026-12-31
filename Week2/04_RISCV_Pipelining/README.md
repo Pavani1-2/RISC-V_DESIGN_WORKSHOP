@@ -246,7 +246,7 @@ Any claimed performance improvement should be supported by measured timing or si
 
 ## 8. TL-Verilog Implementation
 
-Insert the exact TL-Verilog source code used for the pipeline and re-pipelining experiments.
+The workshop evidence for this section is available as one combined screenshot containing the TL-Verilog source code, the corresponding diagram(s) and the Makerchip waveform. Keep these three elements together in that single image rather than creating separate evidence images.
 
 Explain the code with reference to:
 - Stage declarations and stage labels.
@@ -261,36 +261,35 @@ Do not replace the original experiment code with a generic example. Keep the sou
 
 ## 9. Block Diagrams and Simulation Results
 
-Include the actual architecture or pipeline diagram and Makerchip waveform for each completed experiment.
+### Combined Experiment Evidence
 
-For each result, document:
+The pipeline experiment's actual evidence is arranged in one screenshot. The same image contains:
 
-| Documentation item | What to include |
-|---|---|
-| Experiment | Exact experiment name |
-| Diagram | Actual architecture or pipeline diagram |
-| Source code | Exact TL-Verilog source |
-| Inputs | Values or instruction sequence used |
-| Expected behaviour | Theoretical explanation |
-| Simulation evidence | Actual waveform / output screenshot |
-| Observation | What the waveform demonstrates |
-| Verification | Comparison with expected behaviour |
+1. The TL-Verilog source code.
+2. The corresponding pipeline / circuit diagram(s).
+3. The Makerchip simulation waveform.
+
+<!-- Insert the single combined screenshot containing code, diagram(s), and waveform here. -->
+
+Keep the image readable so that the code, diagram labels, signal names and waveform traces can be inspected. Do not split this evidence into three separate screenshots.
+
+For the written result discussion, document the experiment name, input values or instruction sequence, expected behaviour, observed waveform behaviour and whether the result agrees with the theoretical explanation.
 
 ### 9.1 RISC-V Architecture Evidence
 
-Insert the architecture diagram or component diagram used in the workshop, if available. Explain the PC, instruction memory, decoder, register file, ALU, memory interface and write-back path shown.
+Use the architecture / component diagram included in the combined screenshot, where applicable. Explain the PC, instruction memory, decoder, register file, ALU, memory interface and write-back path shown.
 
 ### 9.2 Pipelining Evidence
 
-Insert the actual pipeline diagram and waveform. Identify the stages and explain how signals move between them.
+Refer to the pipeline diagram and Makerchip waveform shown together in the combined screenshot. Identify the stages and explain how signals move between them.
 
 ### 9.3 Hazard Handling Evidence
 
-Insert the actual hazard-related diagram or simulation evidence, if the experiment includes it. Identify the hazard type shown and explain the observed handling. If no hazard simulation was performed, keep the theory section and do not claim a simulated result.
+If the combined screenshot includes a hazard-related diagram or simulation, identify the hazard type shown and explain the observed handling. If no hazard simulation was performed, retain the theory section and do not claim a simulated result.
 
 ### 9.4 Re-pipelining Evidence
 
-Insert the actual original and modified pipeline diagrams, where available, and the corresponding simulation or timing evidence. Explain the differences visible in the experiment.
+If the combined screenshot includes the original and modified pipeline diagrams or related timing evidence, explain the differences visible in the experiment. Do not claim performance improvements unless they are supported by the actual evidence.
 
 ## 10. Learning Outcomes
 
