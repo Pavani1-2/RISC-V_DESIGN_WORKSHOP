@@ -163,13 +163,9 @@ flowchart LR
 
 ### 6.6 Code, Circuit Diagram and Simulation Evidence
 
-**Combined TL-Verilog code and circuit diagram screenshot**
+**Combined TL-Verilog code and circuit diagram and waveform**
 
-<!-- Add the actual combined code-and-circuit-diagram screenshot here. -->
-
-**Separate Makerchip waveform screenshot**
-
-<!-- Add the actual Makerchip waveform screenshot here. -->
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/acbd6584-759b-4c36-ae78-1046c7d840c7" />
 
 **Result analysis**
 
