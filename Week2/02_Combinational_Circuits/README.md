@@ -53,7 +53,7 @@ A Half Adder is called a "half" adder because it does not accept a carry input f
 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 0 | 1 |
 
-### 9.3 Working Principle
+### 5.3 Working Principle
 
 The Half Adder performs the addition of two binary input bits. When both inputs are 0, the output Sum and Carry are 0. When only one input is 1, the Sum becomes 1 and the Carry remains 0. When both inputs are 1, the binary addition result is 10; therefore, Sum becomes 0 and Carry becomes 1.
 
@@ -251,7 +251,7 @@ FPGA implementations may use configurable logic resources, dedicated arithmetic 
 
 For two unsigned n-bit operands, the full product may require up to 2n bits. Signed multiplication requires the appropriate signed representation and interpretation.
 
-### 5.3 Working Principle
+### 9.3 Working Principle
 
 1. Apply the two operands to the multiplier inputs.
 2. Generate partial products or use the multiplication operator supported by the design.
