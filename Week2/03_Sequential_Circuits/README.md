@@ -1,4 +1,4 @@
-# Sequential Circuits – Design and Simulation Using TL-Verilog
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/2ff41dc8-676b-485d-861a-f7cc6fc7ac1d" /># Sequential Circuits – Design and Simulation Using TL-Verilog
 
 **Workshop:** RISC-V Design Workshop  
 **Week:** 02  
@@ -160,9 +160,10 @@ flowchart LR
 ### 6.6 Code, Circuit Diagram and Simulation Evidence
 
 **Combined TL-Verilog code and circuit diagram and waveform screenshot**
-![Uploading image.png…]()
 
 
+
+[Uploading image.png…]()
 
 
 **Result analysis**
