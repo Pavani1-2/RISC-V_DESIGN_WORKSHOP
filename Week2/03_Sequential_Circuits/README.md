@@ -1,4 +1,4 @@
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/2ff41dc8-676b-485d-861a-f7cc6fc7ac1d" /># Sequential Circuits – Design and Simulation Using TL-Verilog
+# Sequential Circuits – Design and Simulation Using TL-Verilog
 
 **Workshop:** RISC-V Design Workshop  
 **Week:** 02  
@@ -104,6 +104,10 @@ flowchart LR
 
 ### 5.5 Code, Circuit Diagram and Simulation Evidence
 
+**Combined TL-Verilog code and circuit diagram screenshot**
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/2ff41dc8-676b-485d-861a-f7cc6fc7ac1d" />
+
 **Makerchip waveform screenshot**
 
 <img width="1080" height="1165" alt="WhatsApp Image 2026-12-31 at 8 06 16 PM" src="https://github.com/user-attachments/assets/e6d954b5-4614-4d3a-9b5d-2034eddc25f5" />
@@ -159,10 +163,13 @@ flowchart LR
 
 ### 6.6 Code, Circuit Diagram and Simulation Evidence
 
-**Combined TL-Verilog code and circuit diagram and waveform screenshot**
+**Combined TL-Verilog code and circuit diagram screenshot**
 
+<!-- Add the actual combined code-and-circuit-diagram screenshot here. -->
 
-![Uploading image.png…]()
+**Separate Makerchip waveform screenshot**
+
+<!-- Add the actual Makerchip waveform screenshot here. -->
 
 **Result analysis**
 
@@ -192,11 +199,10 @@ Sequential circuits retain information because later operations may depend on ea
 
 ## 8. Simulation and Result Documentation
 
-For each experiment, include:
+For each experiment, include the evidence in the same layout used in the workshop:
 
-1. Exact TL-Verilog source code.
-2. Functional block diagram.
-3. Actual Makerchip waveform or output screenshot.
+1. One combined screenshot containing the TL-Verilog source code and its circuit/design diagram.
+2. A separate actual Makerchip waveform screenshot.
 4. Initial/reset conditions used.
 5. Important input and state signals.
 6. Observed output sequence or validity transitions.
