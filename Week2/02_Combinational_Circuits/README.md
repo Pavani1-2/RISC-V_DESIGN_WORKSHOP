@@ -71,13 +71,14 @@ flowchart LR
 
 ### 9.5 Circuit Diagram and Simulation Evidence
 
-**Half Adder circuit diagram placeholder**
+**Half Adder circuit diagram **
 
-[Insert the actual Half Adder circuit diagram screenshot here.]
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/59ab35cc-271f-4043-b51c-b571cba25269" />
 
-**Makerchip waveform / simulation screenshot placeholder**
 
-[Insert the actual Half Adder waveform or simulation screenshot here.]
+**Makerchip waveform / simulation **
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/90dda417-03ef-46be-9c1d-4a1da1a0c021" />
+
 
 **Observation and result analysis**
 
@@ -123,13 +124,13 @@ flowchart LR
 
 ### 9.5 Circuit Diagram and Simulation Evidence
 
-**Full Adder circuit diagram placeholder**
+**Full Adder circuit diagram **
 
 
 <img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/b1f13771-955f-4c58-ac77-c63c6a40d00d" />
 
 
-**Makerchip waveform / simulation screenshot placeholder**
+**Makerchip waveform / simulation **
 
 
 <img width="1600" height="1000" alt="WhatsApp Image 2026-12-30 at 7 21 23 PM" src="https://github.com/user-attachments/assets/8442bc73-194b-4290-87e1-4ee199931797" />
