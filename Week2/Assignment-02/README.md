@@ -275,7 +275,8 @@ The simulation waveform provides a time-based representation of the signals in t
 
 The waveform should be reviewed to understand the signal values and transitions during simulation. The final output should be compared with the manually calculated expected value of 347.
 
-**Insert the Simulation Waveform screenshot below this heading.**
+<img width="1576" height="892" alt="image" src="https://github.com/user-attachments/assets/b7393fbf-474d-4d98-a526-112b6ce4275f" />
+
 
 ## 12. Verification Plan
 
