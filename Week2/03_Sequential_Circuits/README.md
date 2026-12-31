@@ -162,9 +162,7 @@ flowchart LR
 **Combined TL-Verilog code and circuit diagram and waveform screenshot**
 
 
-
-[Uploading image.png…]()
-
+![Uploading image.png…]()
 
 **Result analysis**
 
