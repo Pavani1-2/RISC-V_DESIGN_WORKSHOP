@@ -304,3 +304,112 @@ The combinational-circuit experiments demonstrate how digital logic performs ari
 2. TL-Verilog resources: https://www.tl-x.org/
 3. M. Morris Mano and Michael D. Ciletti, *Digital Design*, Pearson.
 4. Workshop experiment material and notes.
+
+
+## 13. Detailed Design Methodology
+
+The experiments in this section follow a common digital-design workflow. Each design begins with a functional requirement, which is converted into a logical or arithmetic representation before being described in TL-Verilog and examined through simulation.
+
+### 13.1 Understand the Functional Requirement
+
+Identify the purpose of the circuit and the role of every input and output. For arithmetic circuits, determine the operands, operation and expected result. For selection circuits, identify the data inputs and control signals.
+
+### 13.2 Develop the Logic or Arithmetic Representation
+
+Use a truth table, Boolean expression or mathematical equation to describe the expected behaviour. This representation acts as a reference during implementation and verification.
+
+### 13.3 Implement the Design in TL-Verilog
+
+Describe the required operations using TL-Verilog syntax supported by the Makerchip environment. Keep signal names meaningful and ensure that signal widths are appropriate for the values being represented. The source-code placeholders above should contain the exact code used for the corresponding workshop experiment.
+
+### 13.4 Simulate and Inspect the Outputs
+
+Run the design in Makerchip and inspect the generated waveform or output view. Check the input values and corresponding outputs carefully. A simulation screenshot should clearly show the relevant signals and enough information to understand the test.
+
+### 13.5 Compare Expected and Observed Behaviour
+
+Use the truth table or mathematical calculation to determine the expected output. Compare it with the simulated output and document any differences. If a mismatch occurs, review the input values, Boolean expression, arithmetic widths, signedness and implementation.
+
+## 14. Important Digital-Design Concepts
+
+### 14.1 Propagation Delay
+
+Although a combinational circuit does not store a previous state, its output does not change instantaneously in physical hardware. A change at an input must pass through the circuit's logic elements before the output settles. This time is known as propagation delay.
+
+### 14.2 Logic Levels
+
+Digital circuits represent information using two logical states, conventionally written as 0 and 1. The physical voltage ranges corresponding to these states depend on the technology and device specifications. In the logical analysis of the experiments, 0 and 1 are used to describe the expected behaviour.
+
+### 14.3 Bit Width and Range
+
+The bit width determines the range of values a signal can represent. For an unsigned n-bit signal, the representable range is 0 to 2^n − 1. A signed signal uses a signed number representation, such as two's complement, and has a different range. Width selection is particularly important in arithmetic experiments because intermediate and final results may need more bits than the input operands.
+
+### 14.4 Overflow and Truncation
+
+When an arithmetic result requires more bits than the destination signal can hold, the result may be truncated or overflow according to the language and implementation rules. Therefore, the source code's declared widths must be considered when comparing a simulated result with a mathematical calculation.
+
+## 15. Experiment-Wise Technical Discussion
+
+### 15.1 Full Adder – Significance
+
+The Full Adder is a fundamental building block of binary arithmetic. It processes two operand bits together with an incoming carry and produces a sum bit and an outgoing carry. Multiple Full Adders can be connected to form multi-bit addition structures. This makes the Full Adder relevant to arithmetic datapaths used in processors and other digital systems.
+
+During verification, all eight input combinations should be considered where practical. The Sum and Cout signals should be checked independently because they represent different parts of the arithmetic result.
+
+### 15.2 Multiplexer – Significance
+
+A MUX is widely used wherever one signal must be selected from multiple possible sources. The select input determines which data input is transferred to the output. In a processor datapath, multiplexers can select operands, results or control-dependent data paths.
+
+For the 2:1 MUX experiment, test both select conditions. Keep the data inputs distinguishable during testing so that the selected source can be identified clearly in the waveform.
+
+### 15.3 Pythagorean-Theorem Computation – Significance
+
+This experiment illustrates how a mathematical relationship can be represented using hardware arithmetic operations. Squaring values requires multiplication, and combining the squared values requires addition. If the design includes a comparison stage, the comparison determines whether the calculated relationship matches the supplied value.
+
+The mathematical equation provides the reference for verification, while the TL-Verilog source determines the exact implemented data flow. The report should clearly distinguish between the theoretical equation and the operations actually present in the submitted code.
+
+### 15.4 FPGA Multiplication – Significance
+
+Multiplication is an important arithmetic operation in digital systems, including signal processing, embedded systems and processor datapaths. Binary multiplication can be understood through partial products and their accumulation. FPGA devices may provide dedicated arithmetic resources that can implement multiplication efficiently, depending on the target device and synthesis tools.
+
+In this experiment, document the operand widths, output width and signedness used by the actual design. These details are necessary for a meaningful comparison between the expected product and the simulated result.
+
+## 16. Verification Record Template
+
+Use the following table to document the tests performed for each experiment. Add rows as needed and enter values taken from your actual Makerchip simulation.
+
+| Experiment | Input values / control | Expected output | Observed output | Verification status |
+|---|---|---|---|---|
+| Full Adder | [Enter A, B, Cin] | [Enter Sum, Cout] | [Enter simulation output] | [Verified / Needs review] |
+| 2:1 MUX | [Enter A, B, S] | [Enter Y] | [Enter simulation output] | [Verified / Needs review] |
+| Pythagorean computation | [Enter actual operands] | [Enter calculated result] | [Enter simulation output] | [Verified / Needs review] |
+| FPGA multiplication | [Enter operands] | [Enter product] | [Enter simulation output] | [Verified / Needs review] |
+
+## 17. Applications of Combinational Circuits
+
+Combinational logic is used throughout digital hardware. Examples include:
+
+- **Arithmetic Logic Units (ALUs):** perform arithmetic and logical operations on binary data.
+- **Data-selection networks:** use multiplexers to route one of several input signals.
+- **Address and control logic:** generate selection and control outputs from current input conditions.
+- **Digital calculators:** combine arithmetic blocks to perform mathematical operations.
+- **Processor datapaths:** use adders, multiplexers and other combinational blocks to process instructions and data.
+- **FPGA-based systems:** implement custom arithmetic and control functions using configurable hardware resources.
+
+## 18. Documentation and Evidence Guidelines
+
+To make the experiment record clear and reproducible:
+
+- Place each experiment's source code, actual diagram and waveform under its corresponding experiment heading.
+- Use readable screenshots in which signal names and values can be identified.
+- Keep the actual experimental evidence separate from conceptual diagrams provided for explanation.
+- Mention the test inputs and explain why they were selected.
+- Record only outputs that are visible in the actual simulation.
+- Ensure that the conclusion is consistent with the observed evidence.
+- Preserve the original experiment code and results; improve the explanation without changing the design behaviour.
+
+## 19. Extended Conclusion
+
+The four experiments provide an introduction to the design and analysis of combinational digital systems. The Full Adder demonstrates binary addition and carry generation, while the Multiplexer demonstrates selection between data sources using a control signal. The Pythagorean-theorem computation connects mathematical expressions with arithmetic hardware, and the FPGA multiplication experiment introduces the implementation considerations associated with binary products.
+
+Together, these activities strengthen the understanding of Boolean logic, arithmetic datapaths, signal widths, simulation-based verification and hardware-oriented problem solving. By comparing theoretical expectations with actual Makerchip outputs, the learner develops a systematic approach to describing, implementing and validating combinational circuits.
