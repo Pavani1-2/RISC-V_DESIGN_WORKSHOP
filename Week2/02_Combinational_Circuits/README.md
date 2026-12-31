@@ -275,7 +275,7 @@ The combinational-circuit experiments demonstrate how digital logic performs ari
 
 ## 13. Detailed Design Methodology
 
-The experiments in this section follow a common digital-design workflow. Each design begins with a functional requirement, which is converted into a logical or arithmetic representation before being described in TL-Verilog and examined through simulation.
+The experiments in this section follow a common digital-design workflow. Each design begins with a functional requirement, which is converted into a logical or arithmetic representation, implemented in TL-Verilog and examined through simulation. The source code is already maintained separately; this README focuses on the theory, diagrams, waveforms and result discussion.
 
 ### 13.1 Understand the Functional Requirement
 
@@ -287,7 +287,7 @@ Use a truth table, Boolean expression or mathematical equation to describe the e
 
 ### 13.3 Implement the Design in TL-Verilog
 
-Describe the required operations using TL-Verilog syntax supported by the Makerchip environment. Keep signal names meaningful and ensure that signal widths are appropriate for the values being represented. The source-code placeholders above should contain the exact code used for the corresponding workshop experiment.
+The TL-Verilog implementation for each experiment is maintained separately in the project. Ensure that the implementation uses meaningful signal names and appropriate signal widths. This README does not repeat the source code; it provides the theoretical explanation and space for the corresponding circuit diagrams and simulation waveforms.
 
 ### 13.4 Simulate and Inspect the Outputs
 
