@@ -1,4 +1,4 @@
-# RISC-V Architecture, Pipelining and Re-pipelining
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c1ce1f13-4776-448c-a308-0a116a359efb" /># RISC-V Architecture, Pipelining and Re-pipelining
 
 **Workshop:** RISC-V Design Workshop  
 **Week:** 02  
@@ -140,6 +140,9 @@ flowchart TD
 ```
 
 This is an illustrative schedule for a simple pipeline without inserted stalls. Actual timing depends on instruction dependencies, memory behaviour and the implementation.
+**waveform and diagram**
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/6df63180-2c0c-4d8b-953a-3a2522c2ed6f" />
 
 ### 5.5 Latency and Throughput
 
@@ -269,9 +272,8 @@ The pipeline experiment's actual evidence is arranged in one screenshot. The sam
 2. The corresponding pipeline / circuit diagram(s).
 3. The Makerchip simulation waveform.
 
-**Screenshot placeholder — insert ONE combined image below:**
 
-`[Add one screenshot here: TL-Verilog code + pipeline/circuit diagram(s) + Makerchip waveform]`
+<img width="1600" height="1000" alt="WhatsApp Image 2026-12-31 at 2 04 07 PM" src="https://github.com/user-attachments/assets/7692cb9e-1cbd-4af7-9098-b3e866275b8e" />
 
 Keep the image readable so that the code, diagram labels, signal names and waveform traces can be inspected. Do not split this evidence into three separate screenshots.
 
