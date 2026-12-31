@@ -30,7 +30,7 @@ The objectives of this assignment are:
 - To divide an arithmetic operation into two processing stages.
 - To understand how an intermediate signal is used by a subsequent pipeline stage.
 - To implement and propagate a valid-control signal.
-- To use Makerchip to inspect the design visualization and simulation waveform.
+- To document the complete TL-Verilog source code and inspect the simulation waveform.
 - To relate the source code, pipeline architecture, and expected arithmetic result.
 - To document the design process and its supporting visual evidence in a structured manner.
 
@@ -40,7 +40,7 @@ The objectives of this assignment are:
 |---|---|
 | Makerchip | Online environment for entering and inspecting the TL-Verilog design |
 | TL-Verilog | Hardware description language used to describe the pipeline |
-| Design Visualization (VIZ) | Graphical view of the design structure |
+| TL-Verilog Source Code | Complete implementation of the two-stage arithmetic pipeline |
 | Simulation Waveform | Time-based view of the design signals |
 | GitHub | Version control and assignment documentation |
 
@@ -253,13 +253,78 @@ The following sequence describes the general workflow for implementing the assig
 
 This section is reserved for the visual evidence collected during the assignment. All three images should be inserted directly into this README under the relevant headings. No separate screenshots directory is required.
 
-### 11.1 TL-Verilog Design Visualization (VIZ)
+### 11.1 Complete TL-Verilog Source Code
 
-The design visualization provides a graphical representation of the design generated from the TL-Verilog source. It helps in understanding the structure of the design and the relationship between the declared signals.
+The following code is the complete TL-Verilog implementation used for Assignment 02. It defines the student-ID-based operands, organizes the arithmetic expression into two pipeline stages, and includes the valid-control and simulation-control signals.
 
-This image should show the design visualization obtained from Makerchip.
+The code is included directly in this README so that the implementation can be reviewed without opening a separate source-code preview. The standalone source file, `assignment_02.tlv`, is also maintained in this assignment folder.
 
-**Insert the Design VIZ screenshot below this heading.**
+```tlv
+\m5_TLV_version 1d: tl-x.org
+\SV
+   m5_makerchip_module
+\TLV
+   $reset = *reset;
+
+   |calc
+      @0
+         // ROLL NO: 24014
+         $A[7:0] = 10 * 2 + 4;
+         $B[7:0] = 0;
+         $C[7:0] = 10 * 1 + 4;
+         $D[7:0] = 2 + 4 + 0 + 1 + 4;
+         $valid_in = 1'b1;
+
+         // Stage 1: partial sum
+         $sum[8:0] = $A + $B;
+
+      @1
+         // Stage 2: multiply and add
+         $Y[15:0] = ($sum * $C) + $D;
+         $valid_out = $valid_in;
+
+   // Assert these to end simulation (before the cycle limit).
+   *passed = *cyc_cnt > 40;
+   *failed = 1'b0;
+\SV
+   endmodule
+```
+
+#### Explanation of the Source Code
+
+**1. Version declaration and module setup**
+
+The `m5_TLV_version` declaration identifies the TL-Verilog version used by the design. The Makerchip module declaration establishes the module structure in which the design is described.
+
+**2. Reset connection**
+
+The statement `$reset = *reset;` connects the design reset signal to the reset signal provided by the Makerchip environment.
+
+**3. Pipeline scope**
+
+The declaration `|calc` creates a named pipeline scope. The arithmetic signals and operations are described within this scope.
+
+**4. Operand assignments**
+
+The signals A, B, C, and D are assigned using the values derived from student ID 24014. A is assigned 24, B is assigned 0, C is assigned 14, and D is assigned 11. These are constant assignments in this implementation.
+
+**5. Stage 1 – Intermediate addition**
+
+The `@0` section represents the first pipeline stage. The statement `$sum[8:0] = $A + $B;` adds A and B and stores the intermediate result in the 9-bit signal `sum`. For the assigned values, the arithmetic sum is 24.
+
+**6. Stage 2 – Final arithmetic operation**
+
+The `@1` section represents the second pipeline stage. The statement `$Y[15:0] = ($sum * $C) + $D;` uses the intermediate sum, multiplies it by C, and adds D. The output signal Y is declared as 16 bits wide. The expected arithmetic value from the assigned operands is 347.
+
+**7. Valid-control signals**
+
+The input valid signal is assigned logic 1 using `$valid_in = 1'b1;`. The statement `$valid_out = $valid_in;` assigns the input valid signal to the output valid signal in the second stage. This demonstrates the use of a valid-control signal alongside the arithmetic data.
+
+**8. Simulation-control statements**
+
+The `*passed` statement sets the simulation pass condition based on the cycle counter being greater than 40. The `*failed` signal is assigned zero. These are simulation-control statements; they do not independently check whether Y equals 347.
+
+The code listing above is intended to match the standalone `assignment_02.tlv` file. If the source file is changed later, update this README code listing as well so that both remain consistent.
 
 ### 11.2 Two-Stage Pipeline Architecture Diagram
 
@@ -343,7 +408,7 @@ This assignment presents the design of a student-ID-based pipelined arithmetic c
 
 The arithmetic expression is divided into two stages to demonstrate the organization of sequential processing. The first stage calculates the sum of the first two operands, while the second stage uses the intermediate result to perform multiplication and the final addition. The implementation also includes valid-control signal assignments and simulation-control statements.
 
-For student ID 24014, the expected arithmetic result obtained through manual calculation is **347**. The design visualization and simulation waveform provide supporting material for examining the structure and behaviour of the implementation.
+For student ID 24014, the expected arithmetic result obtained through manual calculation is **347**. The source-code listing, pipeline architecture diagram, and simulation waveform provide supporting material for examining the implementation and its behaviour.
 
 Overall, the assignment provides practical exposure to TL-Verilog syntax, pipeline-stage organization, arithmetic hardware description, signal handling, and simulation-based design inspection.
 
@@ -359,7 +424,7 @@ RISC-V_DESIGN_WORKSHOP/
         └── assignment_02.tlv
 ```
 
-The assignment explanation and all visual evidence are intended to be maintained in the same README file. This keeps the submission easy to navigate and allows the design, architecture diagram, and waveform to be reviewed in one place.
+The assignment explanation, complete TL-Verilog code listing, pipeline architecture diagram, and waveform evidence are maintained in the same README file. This keeps the submission easy to navigate and allows the implementation and its supporting evidence to be reviewed in one place.
 
 ## 17. References
 
