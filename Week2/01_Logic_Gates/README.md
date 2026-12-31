@@ -201,52 +201,118 @@ For each gate, insert the actual Makerchip waveform or result screenshot under t
 
 ### 7.1 AND Gate – Simulation Evidence
 
-**Source code:** [Insert the exact AND-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
+
+```tlv
+// Paste the AND gate TL-Verilog code here.
+```
+
+**Logic circuit diagram placeholder**
+
+[Insert the AND gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual AND gate Makerchip waveform or simulation screenshot here.]
 
 **Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the AND truth table above.
-
 ### 7.2 OR Gate – Simulation Evidence
 
-**Source code:** [Insert the exact OR-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
+
+```tlv
+// Paste the OR gate TL-Verilog code here.
+```
+
+**Logic circuit diagram placeholder**
+
+[Insert the OR gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual OR gate Makerchip waveform or simulation screenshot here.]
 
 **Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the OR truth table above.
-
 ### 7.3 NAND Gate – Simulation Evidence
 
-**Source code:** [Insert the exact NAND-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
 
-**Result analysis:** Check that the output is LOW only when both inputs are HIGH.
+```tlv
+// Paste the NAND gate TL-Verilog code here.
+```
 
+**Logic circuit diagram placeholder**
+
+[Insert the NAND gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual NAND gate Makerchip waveform or simulation screenshot here.]
+
+**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the NAND truth table above.
 ### 7.4 NOR Gate – Simulation Evidence
 
-**Source code:** [Insert the exact NOR-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
 
-**Result analysis:** Check that the output is HIGH only when both inputs are LOW.
+```tlv
+// Paste the NOR gate TL-Verilog code here.
+```
 
+**Logic circuit diagram placeholder**
+
+[Insert the NOR gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual NOR gate Makerchip waveform or simulation screenshot here.]
+
+**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the NOR truth table above.
 ### 7.5 XOR Gate – Simulation Evidence
 
-**Source code:** [Insert the exact XOR-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
 
-**Result analysis:** Check that the output is HIGH when the input values differ.
+```tlv
+// Paste the XOR gate TL-Verilog code here.
+```
 
+**Logic circuit diagram placeholder**
+
+[Insert the XOR gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual XOR gate Makerchip waveform or simulation screenshot here.]
+
+**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the XOR truth table above.
 ### 7.6 XNOR Gate – Simulation Evidence
 
-**Source code:** [Insert the exact XNOR-gate TL-Verilog source code.]
+**TL-Verilog source code placeholder**
 
-**Simulation screenshot:** [Insert actual Makerchip screenshot.]
+Paste the exact code used in Makerchip below.
 
-**Result analysis:** Check that the output is HIGH when the input values are equal.
+```tlv
+// Paste the XNOR gate TL-Verilog code here.
+```
 
+**Logic circuit diagram placeholder**
+
+[Insert the XNOR gate circuit diagram image here.]
+
+**Makerchip simulation / waveform placeholder**
+
+[Insert the actual XNOR gate Makerchip waveform or simulation screenshot here.]
+
+**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the XNOR truth table above.
 ## 8. Applications
 
 - AND and OR operations are used in control and decision logic.
