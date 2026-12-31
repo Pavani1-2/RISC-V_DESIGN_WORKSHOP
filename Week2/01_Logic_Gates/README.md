@@ -180,139 +180,154 @@ flowchart LR
 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 0 |
 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 |
 
-## 6. TL-Verilog Implementation Notes
+## 6. Common TL-Verilog Implementation
 
-The following operators are commonly used for bitwise logic in TL-Verilog:
+All six logic gates were implemented as part of a **single TL-Verilog experiment** in Makerchip. The same experiment contains the input signals and the logic expressions for AND, OR, NAND, NOR, XOR and XNOR. Therefore, the source code is presented only once in this section instead of repeating the same program under every gate.
 
-| Operation | Operator / expression |
-|---|---|
-| AND | `A & B` |
-| OR | `A | B` |
-| NAND | `~(A & B)` |
-| NOR | `~(A | B)` |
-| XOR | `A ^ B` |
-| XNOR | `~(A ^ B)` |
+### 6.1 Implementation Approach
 
-Use signal widths that match the experiment. For single-bit inputs and outputs, declare one-bit signals. Add the exact source code from each completed Makerchip experiment below its corresponding heading; do not replace it with an assumed implementation.
+The implementation uses two binary input signals, A and B. The six output expressions are evaluated from these inputs. Each output represents the behaviour of one logic gate.
 
-## 7. Experiment Evidence and Simulation Results
+| Gate | Boolean operation | TL-Verilog bitwise expression |
+|---|---|---|
+| AND | A AND B | `A & B` |
+| OR | A OR B | `A | B` |
+| NAND | NOT (A AND B) | `~(A & B)` |
+| NOR | NOT (A OR B) | `~(A | B)` |
+| XOR | A exclusive-OR B | `A ^ B` |
+| XNOR | NOT (A exclusive-OR B) | `~(A ^ B)` |
 
-For each gate, insert the actual Makerchip waveform or result screenshot under the matching subsection.
+These expressions describe the expected Boolean operations. The exact signal names, widths, input assignments and code structure should match the program used in the Makerchip experiment.
 
-### 7.1 AND Gate – Simulation Evidence
+### 6.2 Complete TL-Verilog Source Code
 
-**TL-Verilog source code placeholder**
-
-Paste the exact code used in Makerchip below.
+**Code insertion placeholder:** Paste the complete TL-Verilog program used for the combined logic-gates experiment in the code block below. Include the full program only once. Do not split it into six separate code listings.
 
 ```tlv
-// Paste the AND gate TL-Verilog code here.
+// Paste the complete TL-Verilog code for all six logic gates here.
+// The code should include the common inputs and all six gate outputs.
 ```
 
-**Logic circuit diagram placeholder**
+### 6.3 Code Explanation
 
-[Insert the AND gate circuit diagram image here.]
+The common source code can be understood through the following functional stages:
 
-**Makerchip simulation / waveform placeholder**
+1. **Input definition:** The two input signals represent the binary values supplied to the logic-gate experiment.
+2. **AND operation:** The AND expression produces 1 only when both input signals are 1.
+3. **OR operation:** The OR expression produces 1 when one or both input signals are 1.
+4. **NAND operation:** The AND result is complemented, producing the opposite output of the AND gate.
+5. **NOR operation:** The OR result is complemented, producing the opposite output of the OR gate.
+6. **XOR operation:** The output becomes 1 when the two input values are different.
+7. **XNOR operation:** The XOR result is complemented, so the output becomes 1 when the input values are equal.
 
-[Insert the actual AND gate Makerchip waveform or simulation screenshot here.]
+When the input signals change, all six output expressions respond according to their respective Boolean functions. This makes it possible to study the behaviour of all the gates within one experiment.
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the AND truth table above.
-### 7.2 OR Gate – Simulation Evidence
+### 6.4 Expected Verification
 
-**TL-Verilog source code placeholder**
+For two input signals, the possible combinations are 00, 01, 10 and 11. The output values for all six gates should correspond to the combined truth table in Section 5. The simulation evidence should be checked against this table before recording the final observations.
 
-Paste the exact code used in Makerchip below.
+## 7. Circuit Diagrams and Simulation Evidence
 
-```tlv
-// Paste the OR gate TL-Verilog code here.
-```
+The source code is common to all six gates, but the circuit diagrams and simulation waveforms are documented separately. This section provides an individual place for each gate's actual diagram and corresponding Makerchip waveform.
 
-**Logic circuit diagram placeholder**
+**Note:** The diagrams and waveform images below are placeholders. Replace each placeholder with the screenshot captured during the experiment. Keep the images in the matching gate subsection so that the circuit and its simulation evidence can be identified easily.
 
-[Insert the OR gate circuit diagram image here.]
+### 7.1 AND Gate – Circuit Diagram and Waveform
 
-**Makerchip simulation / waveform placeholder**
+**Theory recap:** The AND gate produces a HIGH output only when both inputs A and B are HIGH. For all other input combinations, its output remains LOW.
 
-[Insert the actual OR gate Makerchip waveform or simulation screenshot here.]
+**Circuit diagram**
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the OR truth table above.
-### 7.3 NAND Gate – Simulation Evidence
+[Insert the actual AND gate circuit diagram screenshot here.]
 
-**TL-Verilog source code placeholder**
+**Makerchip waveform / simulation result**
 
-Paste the exact code used in Makerchip below.
+[Insert the actual AND gate waveform screenshot here.]
 
-```tlv
-// Paste the NAND gate TL-Verilog code here.
-```
+**Observation and analysis:** Examine the waveform for the four possible input combinations. Verify that the output becomes 1 only for A = 1 and B = 1. Compare the observed output with the AND truth table in Section 4.1.
 
-**Logic circuit diagram placeholder**
+### 7.2 OR Gate – Circuit Diagram and Waveform
 
-[Insert the NAND gate circuit diagram image here.]
+**Theory recap:** The OR gate produces a HIGH output when at least one of the two inputs is HIGH. Its output is LOW only when both inputs are LOW.
 
-**Makerchip simulation / waveform placeholder**
+**Circuit diagram**
 
-[Insert the actual NAND gate Makerchip waveform or simulation screenshot here.]
+[Insert the actual OR gate circuit diagram screenshot here.]
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the NAND truth table above.
-### 7.4 NOR Gate – Simulation Evidence
+**Makerchip waveform / simulation result**
 
-**TL-Verilog source code placeholder**
+[Insert the actual OR gate waveform screenshot here.]
 
-Paste the exact code used in Makerchip below.
+**Observation and analysis:** Check the output for each input combination. Confirm that the output is 0 for A = 0 and B = 0, and 1 for the remaining combinations. Compare the waveform with the OR truth table in Section 4.2.
 
-```tlv
-// Paste the NOR gate TL-Verilog code here.
-```
+### 7.3 NAND Gate – Circuit Diagram and Waveform
 
-**Logic circuit diagram placeholder**
+**Theory recap:** NAND is the complement of the AND operation. Its output is LOW only when both inputs are HIGH; for all other combinations, the output is HIGH.
 
-[Insert the NOR gate circuit diagram image here.]
+**Circuit diagram**
 
-**Makerchip simulation / waveform placeholder**
+[Insert the actual NAND gate circuit diagram screenshot here.]
 
-[Insert the actual NOR gate Makerchip waveform or simulation screenshot here.]
+**Makerchip waveform / simulation result**
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the NOR truth table above.
-### 7.5 XOR Gate – Simulation Evidence
+[Insert the actual NAND gate waveform screenshot here.]
 
-**TL-Verilog source code placeholder**
+**Observation and analysis:** Observe the output transitions as the input values change. Verify that the output is 0 only for A = 1 and B = 1. Compare the result with the NAND truth table in Section 4.3.
 
-Paste the exact code used in Makerchip below.
+### 7.4 NOR Gate – Circuit Diagram and Waveform
 
-```tlv
-// Paste the XOR gate TL-Verilog code here.
-```
+**Theory recap:** NOR is the complement of the OR operation. It produces a HIGH output only when both input signals are LOW.
 
-**Logic circuit diagram placeholder**
+**Circuit diagram**
 
-[Insert the XOR gate circuit diagram image here.]
+[Insert the actual NOR gate circuit diagram screenshot here.]
 
-**Makerchip simulation / waveform placeholder**
+**Makerchip waveform / simulation result**
 
-[Insert the actual XOR gate Makerchip waveform or simulation screenshot here.]
+[Insert the actual NOR gate waveform screenshot here.]
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the XOR truth table above.
-### 7.6 XNOR Gate – Simulation Evidence
+**Observation and analysis:** Check whether the output remains LOW whenever at least one input is HIGH. Confirm that the output becomes 1 only for the input combination A = 0 and B = 0. Compare the waveform with the NOR truth table in Section 4.4.
 
-**TL-Verilog source code placeholder**
+### 7.5 XOR Gate – Circuit Diagram and Waveform
 
-Paste the exact code used in Makerchip below.
+**Theory recap:** The XOR gate produces a HIGH output when its two inputs have different values. When both inputs are equal, the output is LOW.
 
-```tlv
-// Paste the XNOR gate TL-Verilog code here.
-```
+**Circuit diagram**
 
-**Logic circuit diagram placeholder**
+[Insert the actual XOR gate circuit diagram screenshot here.]
 
-[Insert the XNOR gate circuit diagram image here.]
+**Makerchip waveform / simulation result**
 
-**Makerchip simulation / waveform placeholder**
+[Insert the actual XOR gate waveform screenshot here.]
 
-[Insert the actual XNOR gate Makerchip waveform or simulation screenshot here.]
+**Observation and analysis:** Inspect the waveform for both equal and unequal input combinations. Verify that the output is HIGH for 01 and 10, and LOW for 00 and 11. Compare the observed behaviour with the XOR truth table in Section 4.5.
 
-**Result analysis:** Record the tested input combinations and observed output. Compare the observed values with the XNOR truth table above.
+### 7.6 XNOR Gate – Circuit Diagram and Waveform
+
+**Theory recap:** XNOR is the complement of XOR. It produces a HIGH output when both inputs are equal and a LOW output when they are different.
+
+**Circuit diagram**
+
+[Insert the actual XNOR gate circuit diagram screenshot here.]
+
+**Makerchip waveform / simulation result**
+
+[Insert the actual XNOR gate waveform screenshot here.]
+
+**Observation and analysis:** Check the output for all four input combinations. Verify that the output is HIGH for 00 and 11, and LOW for 01 and 10. Compare the waveform with the XNOR truth table in Section 4.6.
+
+### 7.7 Overall Experimental Verification
+
+After adding all six circuit diagrams and waveform screenshots, review the experiment as a whole:
+
+- Confirm that the common TL-Verilog program contains the logic expressions for all six gates.
+- Check that each gate has its corresponding circuit diagram and Makerchip waveform.
+- Compare the output values with the combined truth table in Section 5.
+- Ensure that the screenshots are clear and that the input and output signal labels can be read.
+- Record any differences between the expected truth-table values and the observed simulation output, if present.
+
+**Overall result:** [After examining the actual Makerchip simulation, write whether the six gate outputs agree with their expected truth-table behaviour.]
+
 ## 8. Applications
 
 - AND and OR operations are used in control and decision logic.
