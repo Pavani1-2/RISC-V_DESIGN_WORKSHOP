@@ -269,7 +269,9 @@ The pipeline experiment's actual evidence is arranged in one screenshot. The sam
 2. The corresponding pipeline / circuit diagram(s).
 3. The Makerchip simulation waveform.
 
-<!-- Insert the single combined screenshot containing code, diagram(s), and waveform here. -->
+**Screenshot placeholder — insert ONE combined image below:**
+
+`[Add one screenshot here: TL-Verilog code + pipeline/circuit diagram(s) + Makerchip waveform]`
 
 Keep the image readable so that the code, diagram labels, signal names and waveform traces can be inspected. Do not split this evidence into three separate screenshots.
 
