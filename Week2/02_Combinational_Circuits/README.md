@@ -285,7 +285,7 @@ flowchart LR
 **Makerchip waveform **
 
 
-<!-- Add the actual Makerchip waveform screenshot here. -->
+<img width="619" height="362" alt="WhatsApp Image 2026-12-31 at 8 00 21 PM" src="https://github.com/user-attachments/assets/2aa13fc3-8c47-4fd9-b9ed-d4baa25718b0" />
 
 
 
