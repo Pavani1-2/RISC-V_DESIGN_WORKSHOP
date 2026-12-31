@@ -227,7 +227,7 @@ For two input signals, the possible combinations are 00, 01, 10 and 11. The outp
 
 The source code is common to all six gates, but the circuit diagrams and simulation waveforms are documented separately. This section provides an individual place for each gate's actual diagram and corresponding Makerchip waveform.
 
-**Note:** The diagrams and waveform images below are placeholders. Replace each placeholder with the screenshot captured during the experiment. Keep the images in the matching gate subsection so that the circuit and its simulation evidence can be identified easily.
+**Evidence note:** The circuit diagrams and waveform screenshots for the gate experiments have been added below. Each image is placed in its corresponding gate subsection so that the circuit design and simulation behaviour can be reviewed together.
 
 ### 7.1 AND Gate – Circuit Diagram and Waveform
 
