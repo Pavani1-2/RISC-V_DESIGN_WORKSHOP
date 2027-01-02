@@ -268,7 +268,8 @@ The code is included directly in this README so that the implementation can be r
 
    |calc
       @0
-         // ROLL NO: 24014
+         // ROLL NO: 24EG104E14
+         //Student id:24014
          $A[7:0] = 10 * 2 + 4;
          $B[7:0] = 0;
          $C[7:0] = 10 * 1 + 4;
